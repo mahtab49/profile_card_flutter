@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # stateless_widget_practice
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Profile_card_flutter_ui
+>>>>>>> f8d37aea5a9f81a5769a1630397fde24f4259a97

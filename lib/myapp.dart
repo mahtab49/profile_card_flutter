@@ -28,11 +28,8 @@ class MyApp extends StatelessWidget {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   CircleAvatar(
-                    radius: 40,
-                    child: Icon(
-                      Icons.person,
-                      size: 40,
-                    ),
+                    radius: 50,
+                    backgroundImage: AssetImage('assets/images/pic.jpg'),
                   ),
                   SizedBox(
                     height: 10,
